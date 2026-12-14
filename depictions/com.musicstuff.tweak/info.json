@@ -7,7 +7,8 @@
     "Look: themes and custom colors, fonts, artwork backgrounds, a glass pill tab bar with a round now playing button, decluttering",
     "Now Playing: glass player, animated background, swipe the artwork to skip, double-tap to like, playback speed, sleep timer, audio info",
     "Lyrics: your songs' own lyrics plus synced lyrics from LRCLIB, in Music and on the lock screen",
-    "Lock screen: glass player, swipe the song title to skip, artwork background",
+    "Lock screen: glass player, swipe the song title to skip, artwork background, Standard or Compact layout, hide any part (the card gets shorter)",
+    "Reachability player: the song that's playing in the space at the top, with blurred artwork and controls",
     "Up Next: NextUp 3 by Yves built in, the next song under the lock screen, Control Center and Dynamic Island players",
     "Discord status: iPresence by kainograze built in, with Apple Music's icon and album covers straight from your phone",
     "Last.fm scrobbling, listening stats, song importer, edit song info, Smart Shuffle",
@@ -21,10 +22,32 @@
     {
       "file": "now-playing.png",
       "caption": "Glass Now Playing"
+    },
+    {
+      "file": "reachability.png",
+      "caption": "Player in Reachability"
+    },
+    {
+      "file": "lock-compact.png",
+      "caption": "Compact lock screen player, lyrics"
+    },
+    {
+      "file": "lock-lyrics.png",
+      "caption": "Lock screen player without controls"
     }
   ],
   "credits": "NextUp 3 by Yves (GPL-3.0). iPresence by kainograze (GPL-2.0 or later). Synced lyrics from LRCLIB. MusicStuff is GPL-3.0. Apple Music and its icon belong to Apple; not affiliated with Apple or Discord.",
   "changelog": [
+    {
+      "version": "2.5.0",
+      "changes": [
+        "Reachability player: the song that's playing in the space at the top, with blurred artwork, artwork, song and controls",
+        "Lock screen player: Standard or Compact layout",
+        "Hide the lock screen player's controls, progress bar, times, visualizer, AirPlay, headphones, previous or next; the card gets shorter",
+        "Lock screen artwork background follows song changes in the background",
+        "Lock screen lyrics show with the compact player"
+      ]
+    },
     {
       "version": "2.3.0",
       "changes": [

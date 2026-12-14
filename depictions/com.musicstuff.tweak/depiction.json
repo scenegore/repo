@@ -20,12 +20,24 @@
             {
               "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/now-playing.png",
               "accessibilityText": "Glass Now Playing"
+            },
+            {
+              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/reachability.png",
+              "accessibilityText": "Player in Reachability"
+            },
+            {
+              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/lock-compact.png",
+              "accessibilityText": "Compact lock screen player, lyrics"
+            },
+            {
+              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/lock-lyrics.png",
+              "accessibilityText": "Lock screen player without controls"
             }
           ]
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Apple Music, reimagined. MusicStuff restyles and extends the Music app, its lock screen player and Control Center. Everything is set up in Settings → MusicStuff, and Feature Check shows what works on your phone.\n\n- Look: themes and custom colors, fonts, artwork backgrounds, a glass pill tab bar with a round now playing button, decluttering\n- Now Playing: glass player, animated background, swipe the artwork to skip, double-tap to like, playback speed, sleep timer, audio info\n- Lyrics: your songs' own lyrics plus synced lyrics from LRCLIB, in Music and on the lock screen\n- Lock screen: glass player, swipe the song title to skip, artwork background\n- Up Next: NextUp 3 by Yves built in, the next song under the lock screen, Control Center and Dynamic Island players\n- Discord status: iPresence by kainograze built in, with Apple Music's icon and album covers straight from your phone\n- Last.fm scrobbling, listening stats, song importer, edit song info, Smart Shuffle\n- Feature Check with Test Everything: tests every feature, then puts your settings back",
+          "markdown": "Apple Music, reimagined. MusicStuff restyles and extends the Music app, its lock screen player and Control Center. Everything is set up in Settings → MusicStuff, and Feature Check shows what works on your phone.\n\n- Look: themes and custom colors, fonts, artwork backgrounds, a glass pill tab bar with a round now playing button, decluttering\n- Now Playing: glass player, animated background, swipe the artwork to skip, double-tap to like, playback speed, sleep timer, audio info\n- Lyrics: your songs' own lyrics plus synced lyrics from LRCLIB, in Music and on the lock screen\n- Lock screen: glass player, swipe the song title to skip, artwork background, Standard or Compact layout, hide any part (the card gets shorter)\n- Reachability player: the song that's playing in the space at the top, with blurred artwork and controls\n- Up Next: NextUp 3 by Yves built in, the next song under the lock screen, Control Center and Dynamic Island players\n- Discord status: iPresence by kainograze built in, with Apple Music's icon and album covers straight from your phone\n- Last.fm scrobbling, listening stats, song importer, edit song info, Smart Shuffle\n- Feature Check with Test Everything: tests every feature, then puts your settings back",
           "useSpacing": true
         },
         {
@@ -38,7 +50,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "2.3.0"
+          "text": "2.5.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -48,7 +60,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Author",
-          "text": "MusicStuff"
+          "text": "scenegore"
         },
         {
           "class": "DepictionTableButtonView",
@@ -74,6 +86,17 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "2.5.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Reachability player: the song that's playing in the space at the top, with blurred artwork, artwork, song and controls\n- Lock screen player: Standard or Compact layout\n- Hide the lock screen player's controls, progress bar, times, visualizer, AirPlay, headphones, previous or next; the card gets shorter\n- Lock screen artwork background follows song changes in the background\n- Lock screen lyrics show with the compact player",
+          "useSpacing": false
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "2.3.0",
