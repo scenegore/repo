@@ -1,0 +1,121 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "headerImage": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/library.png",
+  "tintColor": "#FA2D48",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 14,
+          "itemSize": "{160, 346}",
+          "screenshots": [
+            {
+              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/library.png",
+              "accessibilityText": "Library with the glass tab bar"
+            },
+            {
+              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/now-playing.png",
+              "accessibilityText": "Glass Now Playing"
+            },
+            {
+              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/settings.png",
+              "accessibilityText": "Settings"
+            },
+            {
+              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/radio.png",
+              "accessibilityText": "Radio"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Apple Music, reimagined. MusicStuff restyles and extends the Music app, its lock screen player and Control Center. Everything is set up in Settings → MusicStuff, and Feature Check shows what works on your phone.\n\n- Look: themes and custom colors, fonts, artwork backgrounds, a glass pill tab bar with a round now playing button, decluttering\n- Now Playing: glass player, animated background, swipe the artwork to skip, double-tap to like, playback speed, sleep timer, audio info\n- Lyrics: your songs' own lyrics plus synced lyrics from LRCLIB, in Music and on the lock screen\n- Lock screen: glass player, swipe the song title to skip, artwork background\n- Up Next: NextUp 3 by Yves built in, the next song under the lock screen, Control Center and Dynamic Island players\n- Discord status: iPresence by kainograze built in, with Apple Music's icon and album covers straight from your phone\n- Last.fm scrobbling, listening stats, song importer, edit song info, Smart Shuffle\n- Feature Check with Test Everything: tests every feature, then puts your settings back",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Information"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "2.3.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 16 · rootless (Dopamine)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Author",
+          "text": "MusicStuff"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source code",
+          "action": "https://github.com/scenegore/MusicStuff",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Credits"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "NextUp 3 by Yves (GPL-3.0). iPresence by kainograze (GPL-2.0 or later). Synced lyrics from LRCLIB. MusicStuff is GPL-3.0. Apple Music and its icon belong to Apple; not affiliated with Apple or Discord.",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "2.3.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Discord status shows the Music icon from the very first update after a respring\n- Discord status switches straight to the next song instead of disappearing for a few seconds\n- Test Everything in Feature Check: tests every feature and puts your settings back\n- Album covers on Discord come from your phone through your own Discord application",
+          "useSpacing": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "2.2.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Discord status (iPresence built in), with a Discord login page",
+          "useSpacing": false
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "2.1.4",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Lock screen lyrics hide when nothing is playing\n- Less lag, and the Up Next swipe no longer opens the camera",
+          "useSpacing": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+Origin: scenegore's repo
+Label: scenegore's repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: MusicStuff and other tweaks for iOS 16 (rootless)
+MD5Sum:
+ 3cfe4392053af467407872c1bd8806b1 1015 Packages
+ 4da8dfb62785aea1b2b1e3d5deae13b8 566 Packages.gz
+ 406bcce4c76d9fb894fffed11ef41144 637 Packages.bz2
+ 9ee1fc9ef1d8d2eedaad1c82e7750400 644 Packages.xz
+SHA1:
+ 309fcbdcfd4afbaacc0ab12f0defd74558bcc36b 1015 Packages
+ f253606aa9bee98d415c08f82b88e5d5b44f7437 566 Packages.gz
+ 3c3b54afbfca5068f761c0af8de815c4d8e14ecf 637 Packages.bz2
+ 325d7fdc2abcb02e8b082a1bbdc21568f3d0a927 644 Packages.xz
+SHA256:
+ ed862c1c9daa37f50074406f357cf3b607ca13abef64c7c843683d9ff8672f7e 1015 Packages
+ 7e7b5486cde7cf91db78c7d8c63830eaefb40fe94de1524e7c821201c7086a41 566 Packages.gz
+ 3b2598f0592fe1cc0f3d04c7c5977844d971cdf45a76510afa72554dcac7fac6 637 Packages.bz2
+ 6e2e47527480ca990a495eb55931a960b08302d6349ad230fd4d94fc51539a48 644 Packages.xz

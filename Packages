@@ -1,0 +1,21 @@
+Package: com.musicstuff.tweak
+Name: MusicStuff
+Version: 2.3.0
+Architecture: iphoneos-arm64
+Description: A modern makeover for Apple Music: floating glass tab bar, glass Now Playing, themes, lyrics, sleep timer, listening stats, Last.fm, lock screen extras and MP3 import.
+Maintainer: MusicStuff
+Author: MusicStuff
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader, com.opa334.libsandy
+Conflicts: com.yves.nextup3
+Replaces: com.yves.nextup3
+Provides: com.yves.nextup3
+Installed-Size: 5336
+Depiction: https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/
+SileoDepiction: https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/depiction.json
+Icon: https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/icon.png
+Filename: debs/com.musicstuff.tweak_2.3.0_iphoneos-arm64.deb
+Size: 868018
+MD5sum: 80653036a5b357a2abce42768c42cf64
+SHA1: 254497a22daf52cc2a0212bf052bc681ab27b02b
+SHA256: c0e6bb69ddfd9bfa244926b659622481426305a51db225ecc241981b84498559
