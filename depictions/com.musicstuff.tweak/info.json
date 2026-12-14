@@ -14,25 +14,42 @@
     "Feature Check with Test Everything: tests every feature, then puts your settings back"
   ],
   "screenshots": [
-    {"file": "library.png", "caption": "Library with the glass tab bar"},
-    {"file": "now-playing.png", "caption": "Glass Now Playing"},
-    {"file": "settings.png", "caption": "Settings"},
-    {"file": "radio.png", "caption": "Radio"}
+    {
+      "file": "library.png",
+      "caption": "Library with the glass tab bar"
+    },
+    {
+      "file": "now-playing.png",
+      "caption": "Glass Now Playing"
+    },
+    {
+      "file": "radio.png",
+      "caption": "Radio"
+    }
   ],
   "credits": "NextUp 3 by Yves (GPL-3.0). iPresence by kainograze (GPL-2.0 or later). Synced lyrics from LRCLIB. MusicStuff is GPL-3.0. Apple Music and its icon belong to Apple; not affiliated with Apple or Discord.",
   "changelog": [
-    {"version": "2.3.0", "changes": [
-      "Discord status shows the Music icon from the very first update after a respring",
-      "Discord status switches straight to the next song instead of disappearing for a few seconds",
-      "Test Everything in Feature Check: tests every feature and puts your settings back",
-      "Album covers on Discord come from your phone through your own Discord application"
-    ]},
-    {"version": "2.2.0", "changes": [
-      "Discord status (iPresence built in), with a Discord login page"
-    ]},
-    {"version": "2.1.4", "changes": [
-      "Lock screen lyrics hide when nothing is playing",
-      "Less lag, and the Up Next swipe no longer opens the camera"
-    ]}
+    {
+      "version": "2.3.0",
+      "changes": [
+        "Discord status shows the Music icon from the very first update after a respring",
+        "Discord status switches straight to the next song instead of disappearing for a few seconds",
+        "Test Everything in Feature Check: tests every feature and puts your settings back",
+        "Album covers on Discord come from your phone through your own Discord application"
+      ]
+    },
+    {
+      "version": "2.2.0",
+      "changes": [
+        "Discord status (iPresence built in), with a Discord login page"
+      ]
+    },
+    {
+      "version": "2.1.4",
+      "changes": [
+        "Lock screen lyrics hide when nothing is playing",
+        "Less lag, and the Up Next swipe no longer opens the camera"
+      ]
+    }
   ]
 }
