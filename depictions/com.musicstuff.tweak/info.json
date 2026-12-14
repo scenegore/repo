@@ -21,10 +21,6 @@
     {
       "file": "now-playing.png",
       "caption": "Glass Now Playing"
-    },
-    {
-      "file": "radio.png",
-      "caption": "Radio"
     }
   ],
   "credits": "NextUp 3 by Yves (GPL-3.0). iPresence by kainograze (GPL-2.0 or later). Synced lyrics from LRCLIB. MusicStuff is GPL-3.0. Apple Music and its icon belong to Apple; not affiliated with Apple or Discord.",
