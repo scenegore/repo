@@ -16,24 +16,36 @@
   ],
   "screenshots": [
     {
-      "file": "library.png",
-      "caption": "Library with the glass tab bar"
-    },
-    {
       "file": "now-playing.png",
       "caption": "Glass Now Playing"
     },
     {
-      "file": "reachability.png",
-      "caption": "Player in Reachability"
+      "file": "lyrics.png",
+      "caption": "Synced lyrics"
+    },
+    {
+      "file": "library.png",
+      "caption": "Library, glass tab bar"
+    },
+    {
+      "file": "settings.png",
+      "caption": "MusicStuff settings"
+    },
+    {
+      "file": "lock-big.png",
+      "caption": "Big lock screen player"
     },
     {
       "file": "lock-compact.png",
       "caption": "Compact lock screen player, lyrics"
     },
     {
-      "file": "lock-lyrics.png",
-      "caption": "Lock screen player without controls"
+      "file": "reachability.png",
+      "caption": "Player in Reachability"
+    },
+    {
+      "file": "discord.png",
+      "caption": "Discord status"
     }
   ],
   "credits": "NextUp 3 by Yves (GPL-3.0). iPresence by kainograze (GPL-2.0 or later). Synced lyrics from LRCLIB. MusicStuff is GPL-3.0. Apple Music and its icon belong to Apple; not affiliated with Apple or Discord.",

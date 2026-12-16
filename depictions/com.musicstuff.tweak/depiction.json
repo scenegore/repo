@@ -1,7 +1,7 @@
 {
   "minVersion": "0.1",
   "class": "DepictionTabView",
-  "headerImage": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/library.png",
+  "headerImage": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/now-playing.png",
   "tintColor": "#FA2D48",
   "tabs": [
     {
@@ -14,24 +14,36 @@
           "itemSize": "{160, 346}",
           "screenshots": [
             {
-              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/library.png",
-              "accessibilityText": "Library with the glass tab bar"
-            },
-            {
               "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/now-playing.png",
               "accessibilityText": "Glass Now Playing"
             },
             {
-              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/reachability.png",
-              "accessibilityText": "Player in Reachability"
+              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/lyrics.png",
+              "accessibilityText": "Synced lyrics"
+            },
+            {
+              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/library.png",
+              "accessibilityText": "Library, glass tab bar"
+            },
+            {
+              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/settings.png",
+              "accessibilityText": "MusicStuff settings"
+            },
+            {
+              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/lock-big.png",
+              "accessibilityText": "Big lock screen player"
             },
             {
               "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/lock-compact.png",
               "accessibilityText": "Compact lock screen player, lyrics"
             },
             {
-              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/lock-lyrics.png",
-              "accessibilityText": "Lock screen player without controls"
+              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/reachability.png",
+              "accessibilityText": "Player in Reachability"
+            },
+            {
+              "url": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/discord.png",
+              "accessibilityText": "Discord status"
             }
           ]
         },
