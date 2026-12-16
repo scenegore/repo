@@ -7,7 +7,7 @@
     "Look: themes and custom colors, fonts, artwork backgrounds, a glass pill tab bar with a round now playing button, decluttering",
     "Now Playing: glass player, animated background, swipe the artwork to skip, double-tap to like, playback speed, sleep timer, audio info",
     "Lyrics: your songs' own lyrics plus synced lyrics from LRCLIB, in Music and on the lock screen",
-    "Lock screen: glass player, swipe the song title to skip, artwork background, Standard, Compact or Big layout, see-through background, hide any part (the card gets shorter)",
+    "Lock screen: glass player, swipe the song title to skip, artwork background, Standard or Compact layout, hide any part (the card gets shorter)",
     "Reachability player: the song that's playing in the space at the top, with blurred artwork and controls",
     "Up Next: NextUp 3 by Yves built in, the next song under the lock screen, Control Center and Dynamic Island players",
     "Discord status: iPresence by kainograze built in, with Apple Music's icon and album covers straight from your phone",
@@ -38,17 +38,6 @@
   ],
   "credits": "NextUp 3 by Yves (GPL-3.0). iPresence by kainograze (GPL-2.0 or later). Synced lyrics from LRCLIB. MusicStuff is GPL-3.0. Apple Music and its icon belong to Apple; not affiliated with Apple or Discord.",
   "changelog": [
-    {
-      "version": "2.6.0",
-      "changes": [
-        "Lock screen: new Big layout (large artwork, bigger card) and a see-through background option",
-        "Compact and Big: the artist shows, long names scroll, swiping no longer drags the buttons or catches the volume slider",
-        "Swiping the artwork no longer opens the big cover when that's turned off",
-        "Lyrics hide when you open the camera from the lock screen",
-        "Discord: album covers show up sooner and are remembered after a respring",
-        "Settings sliders work again"
-      ]
-    },
     {
       "version": "2.5.0",
       "changes": [
