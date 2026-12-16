@@ -42,3 +42,26 @@ Size: 902626
 MD5sum: 2e0315bb1b91900e055a6a9ad073a2dc
 SHA1: 5cbb0159a934d139c4248a546af950a75c103fea
 SHA256: 3ba4cf5751bc2f6652bb4e6fff5efd5b6ce32009a6bdf506bfd62e162be7bf5c
+
+Package: com.musicstuff.tweak
+Name: MusicStuff
+Version: 2.6.3
+Architecture: iphoneos-arm64
+Description: Apple Music, reimagined for iOS 16: glass tab bar and player, themes, synced lyrics on the lock screen, Up Next (NextUp 3), Discord status, a Reachability player, Last.fm, stats and MP3 import.
+Maintainer: scenegore
+Author: scenegore
+Section: Tweaks
+Depiction: https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/
+SileoDepiction: https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/depiction.json
+Icon: https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/icon.png
+Homepage: https://github.com/scenegore/MusicStuff
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader, com.opa334.libsandy
+Conflicts: com.yves.nextup3
+Replaces: com.yves.nextup3
+Provides: com.yves.nextup3
+Installed-Size: 5585
+Filename: debs/com.musicstuff.tweak_2.6.3_iphoneos-arm64.deb
+Size: 914872
+MD5sum: 16de680b71d3985a037520ced24c4232
+SHA1: 24867063ccfa710ba15b9428778edd5ff845569f
+SHA256: cddaf72194e12fde3561eba3465a2c26a28dcb101f0a57e3f14927e96228fd48
