@@ -28,6 +28,13 @@
   "credits": "Minimum by scenegore. Works alongside MusicStuff's Reachability player.",
   "changelog": [
     {
+      "version": "0.6.24",
+      "changes": [
+        "Control Center: animated icons (rotation lock and others) are monochrome too: a light tile with a black glyph when on",
+        "Removed debug logging used while tuning the keyboard"
+      ]
+    },
+    {
       "version": "0.6.23",
       "changes": [
         "First release on the repo",
