@@ -1,0 +1,69 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#FFFFFF",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Maximal minimalism. Minimum swaps the home screen for a calm, text-only launcher and turns iOS pure black and monochrome. Flip the ring/silent switch to turn it on or off. Long-press the home screen for settings.\n\n- Text-only launcher: favourites on home, swipe left for all apps, type to search, hide apps, mindful pause before distracting apps\n- Quiet lines around the clock: next event, now playing, today's screen time\n- Notification digest: batch notifications and deliver them at set times, with apps you choose let straight through\n- OLED look: pure black wallpaper, Control Center, notifications and keyboard, with every button recoloured individually\n- Ring/silent switch turns Minimum on and off with a calm transition\n- Settings from the home screen (long-press) or Settings → Minimum, same text-only design\n- Safe mode: an app that crashes twice in a row runs without Minimum",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Information"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "0.6.23"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 16 · rootless (Dopamine)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Author",
+          "text": "scenegore"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Credits"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Minimum by scenegore. Works alongside MusicStuff's Reachability player.",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.6.23",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- First release on the repo\n- Per-key OLED keyboard (no filters), always dark while Minimum is on\n- Black wallpaper everywhere while Minimum is on, yours comes back when it's off\n- Spotlight's search bar goes black with the keyboard\n- Settings → Minimum uses the same text-only panel as the home screen",
+          "useSpacing": false
+        }
+      ]
+    }
+  ]
+}

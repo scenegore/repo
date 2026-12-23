@@ -1,6 +1,6 @@
 # scenegore's repo
 
-A Sileo / Zebra source for [MusicStuff](https://github.com/scenegore/MusicStuff) (iOS 16, rootless).
+A Sileo / Zebra source for [MusicStuff](https://github.com/scenegore/MusicStuff) and Minimum (iOS 16, rootless).
 
 **Add it:** open <https://scenegore.github.io/repo/> on your iPhone and tap **Add to Sileo**, or add
 `https://scenegore.github.io/repo/` in your package manager.

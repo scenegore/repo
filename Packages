@@ -1,3 +1,23 @@
+Package: com.minimum.tweak
+Name: Minimum
+Description: Maximal minimalism. A text-only launcher and a calmer, monochrome iOS.
+Maintainer: scenegore
+Author: scenegore
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 14.0)
+Recommends: com.opa334.ccsupport
+Architecture: iphoneos-arm64
+Version: 0.6.23
+Installed-Size: 1240
+Depiction: https://scenegore.github.io/repo/depictions/com.minimum.tweak/
+SileoDepiction: https://scenegore.github.io/repo/depictions/com.minimum.tweak/depiction.json
+Icon: https://scenegore.github.io/repo/depictions/com.minimum.tweak/icon.png
+Filename: debs/com.minimum.tweak_0.6.23_iphoneos-arm64.deb
+Size: 255282
+MD5sum: f19bd7cdad12e8c73b94453e4881ecc1
+SHA1: 4de9b9bf19e2122d141a1e7f800a01038aee1fc2
+SHA256: ca20b12f82c839589daad72670c1225427e7ff1cfdba62d12df8f8ebc3f44a98
+
 Package: com.musicstuff.tweak
 Name: MusicStuff
 Version: 2.3.0
