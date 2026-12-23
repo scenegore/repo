@@ -11,7 +11,20 @@
     "Settings from the home screen (long-press) or Settings → Minimum, same text-only design",
     "Safe mode: an app that crashes twice in a row runs without Minimum"
   ],
-  "screenshots": [],
+  "screenshots": [
+    {
+      "file": "home.png",
+      "caption": "Text-only home screen"
+    },
+    {
+      "file": "apps.png",
+      "caption": "All apps, A to Z"
+    },
+    {
+      "file": "control-center.png",
+      "caption": "OLED Control Center"
+    }
+  ],
   "credits": "Minimum by scenegore. Works alongside MusicStuff's Reachability player.",
   "changelog": [
     {
