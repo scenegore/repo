@@ -8,6 +8,25 @@
       "class": "DepictionStackView",
       "views": [
         {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 14,
+          "itemSize": "{160, 346}",
+          "screenshots": [
+            {
+              "url": "https://scenegore.github.io/repo/depictions/com.minimum.tweak/screenshots/home.png",
+              "accessibilityText": "Text-only home screen"
+            },
+            {
+              "url": "https://scenegore.github.io/repo/depictions/com.minimum.tweak/screenshots/apps.png",
+              "accessibilityText": "All apps, A to Z"
+            },
+            {
+              "url": "https://scenegore.github.io/repo/depictions/com.minimum.tweak/screenshots/control-center.png",
+              "accessibilityText": "OLED Control Center"
+            }
+          ]
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "Maximal minimalism. Minimum swaps the home screen for a calm, text-only launcher and turns iOS pure black and monochrome. Flip the ring/silent switch to turn it on or off. Long-press the home screen for settings.\n\n- Text-only launcher: favourites on home, swipe left for all apps, type to search, hide apps, mindful pause before distracting apps\n- Quiet lines around the clock: next event, now playing, today's screen time\n- Notification digest: batch notifications and deliver them at set times, with apps you choose let straight through\n- OLED look: pure black wallpaper, Control Center, notifications and keyboard, with every button recoloured individually\n- Ring/silent switch turns Minimum on and off with a calm transition\n- Settings from the home screen (long-press) or Settings → Minimum, same text-only design\n- Safe mode: an app that crashes twice in a row runs without Minimum",
           "useSpacing": true
@@ -65,5 +84,6 @@
         }
       ]
     }
-  ]
+  ],
+  "headerImage": "https://scenegore.github.io/repo/depictions/com.minimum.tweak/screenshots/home.png"
 }
