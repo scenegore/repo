@@ -98,30 +98,30 @@ def main():
 def write_depictions(folder, info, c):
     pkg = c["Package"]
     base = f"{URL}depictions/{pkg}/"
-    shots = [{"url": base + "screenshots/" + s["file"], "accessibilityText": s["caption"]} for s in info["screenshots"]]
+    shots = [{"url": base + "screenshots/" + s["file"], "accessibilityText": s["caption"]} for s in info.get("screenshots", [])]
     changes = []
     for ch in info["changelog"]:
         changes += [{"class": "DepictionSubheaderView", "title": ch["version"], "useBoldText": True, "useBottomMargin": False},
                     {"class": "DepictionMarkdownView", "markdown": "\n".join("- " + x for x in ch["changes"]), "useSpacing": False}]
-    details = [
-        {"class": "DepictionScreenshotsView", "itemCornerRadius": 14, "itemSize": "{160, 346}", "screenshots": shots},
+    details = ([{"class": "DepictionScreenshotsView", "itemCornerRadius": 14, "itemSize": "{160, 346}", "screenshots": shots}] if shots else []) + [
         {"class": "DepictionMarkdownView", "markdown": info["intro"] + "\n\n" + "\n".join("- " + x for x in info["features"]), "useSpacing": True},
         {"class": "DepictionSeparatorView"},
         {"class": "DepictionHeaderView", "title": "Information"},
         {"class": "DepictionTableTextView", "title": "Version", "text": c["Version"]},
         {"class": "DepictionTableTextView", "title": "Compatibility", "text": info["compatibility"]},
         {"class": "DepictionTableTextView", "title": "Author", "text": c.get("Author", "")},
-        {"class": "DepictionTableButtonView", "title": "Source code", "action": info["source"], "openExternal": True},
+    ] + ([{"class": "DepictionTableButtonView", "title": "Source code", "action": info["source"], "openExternal": True}] if info.get("source") else []) + [
         {"class": "DepictionSeparatorView"},
         {"class": "DepictionHeaderView", "title": "Credits"},
         {"class": "DepictionMarkdownView", "markdown": info["credits"], "useSpacing": True},
     ]
     depiction = {
-        "minVersion": "0.1", "class": "DepictionTabView", "headerImage": base + "screenshots/" + info["screenshots"][0]["file"],
+        "minVersion": "0.1", "class": "DepictionTabView",
         "tintColor": info.get("tint", "#FA2D48"),
         "tabs": [{"tabname": "Details", "class": "DepictionStackView", "views": details},
                  {"tabname": "Changelog", "class": "DepictionStackView", "views": changes}],
     }
+    if shots: depiction["headerImage"] = shots[0]["url"]
     json.dump(depiction, open(os.path.join(folder, "depiction.json"), "w"), indent=2, ensure_ascii=False)
 
     e = html.escape
@@ -131,11 +131,11 @@ def write_depictions(folder, info, c):
 <title>{e(c['Name'])}</title><link rel="stylesheet" href="../../style.css"></head>
 <body><main>
 <header class="pkg"><img src="icon.png" alt=""><div><h1>{e(c['Name'])}</h1><p class="muted">Version {e(c['Version'])} · {e(info['compatibility'])}</p></div></header>
-<div class="shots">{''.join(f'<img src="screenshots/{e(s["file"])}" alt="{e(s["caption"])}">' for s in info['screenshots'])}</div>
+<div class="shots">{''.join(f'<img src="screenshots/{e(s["file"])}" alt="{e(s["caption"])}">' for s in info.get('screenshots', []))}</div>
 <section>{md(info['intro'])}<ul>{''.join(f'<li>{e(x)}</li>' for x in info['features'])}</ul></section>
 <h2>What's new in {e(info['changelog'][0]['version'])}</h2><ul>{''.join(f'<li>{e(x)}</li>' for x in info['changelog'][0]['changes'])}</ul>
 <h2>Credits</h2>{md(info['credits'])}
-<p><a href="{e(info['source'])}">Source code on GitHub</a></p>
+{f'<p><a href="{e(info["source"])}">Source code on GitHub</a></p>' if info.get('source') else ''}
 </main></body></html>
 """
     open(os.path.join(folder, "index.html"), "w").write(page)

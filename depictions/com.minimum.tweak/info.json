@@ -1,0 +1,28 @@
+{
+  "tint": "#FFFFFF",
+  "compatibility": "iOS 16 · rootless (Dopamine)",
+  "intro": "Maximal minimalism. Minimum swaps the home screen for a calm, text-only launcher and turns iOS pure black and monochrome. Flip the ring/silent switch to turn it on or off. Long-press the home screen for settings.",
+  "features": [
+    "Text-only launcher: favourites on home, swipe left for all apps, type to search, hide apps, mindful pause before distracting apps",
+    "Quiet lines around the clock: next event, now playing, today's screen time",
+    "Notification digest: batch notifications and deliver them at set times, with apps you choose let straight through",
+    "OLED look: pure black wallpaper, Control Center, notifications and keyboard, with every button recoloured individually",
+    "Ring/silent switch turns Minimum on and off with a calm transition",
+    "Settings from the home screen (long-press) or Settings → Minimum, same text-only design",
+    "Safe mode: an app that crashes twice in a row runs without Minimum"
+  ],
+  "screenshots": [],
+  "credits": "Minimum by scenegore. Works alongside MusicStuff's Reachability player.",
+  "changelog": [
+    {
+      "version": "0.6.23",
+      "changes": [
+        "First release on the repo",
+        "Per-key OLED keyboard (no filters), always dark while Minimum is on",
+        "Black wallpaper everywhere while Minimum is on, yours comes back when it's off",
+        "Spotlight's search bar goes black with the keyboard",
+        "Settings → Minimum uses the same text-only panel as the home screen"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,6 @@
 {
   "minVersion": "0.1",
   "class": "DepictionTabView",
-  "headerImage": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/now-playing.png",
   "tintColor": "#FA2D48",
   "tabs": [
     {
@@ -155,5 +154,6 @@
         }
       ]
     }
-  ]
+  ],
+  "headerImage": "https://scenegore.github.io/repo/depictions/com.musicstuff.tweak/screenshots/now-playing.png"
 }
