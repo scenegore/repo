@@ -41,7 +41,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "0.6.23"
+          "text": "0.6.24"
         },
         {
           "class": "DepictionTableTextView",
@@ -71,6 +71,17 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.6.24",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Control Center: animated icons (rotation lock and others) are monochrome too: a light tile with a black glyph when on\n- Removed debug logging used while tuning the keyboard",
+          "useSpacing": false
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "0.6.23",
