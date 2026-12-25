@@ -41,7 +41,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "0.6.34"
+          "text": "0.6.35"
         },
         {
           "class": "DepictionTableTextView",
@@ -71,6 +71,17 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.6.35",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Intro: the last page lifts away like closing an app: it follows your finger, shrinks and rounds its corners, then carries on up with your swipe",
+          "useSpacing": false
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "0.6.34",
