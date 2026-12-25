@@ -41,7 +41,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "0.6.35"
+          "text": "0.6.36"
         },
         {
           "class": "DepictionTableTextView",
@@ -71,6 +71,17 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "0.6.36",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Intro: no page dots, just skip and next",
+          "useSpacing": false
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "0.6.35",
