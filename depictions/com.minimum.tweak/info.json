@@ -28,6 +28,19 @@
   "credits": "Minimum by scenegore. Works alongside MusicStuff's Reachability player.",
   "changelog": [
     {
+      "version": "0.6.34",
+      "changes": [
+        "New: a short intro after install showing what is on and off; tap any line to switch it, swipe up on the last page to begin. Settings › Show intro again",
+        "New options: Still wallpaper (no tilt motion, on), Reduce transparency and Grayscale (Apple's own settings, off; yours come back when Minimum is off)",
+        "New background service switches: Block Siri learning, Block photo analysis",
+        "The stock home screen is no longer drawn behind the launcher (lighter on the system)",
+        "Apps close into the middle of the screen instead of towards their hidden icon",
+        "App list no longer slides back home while scrolling or searching",
+        "Fixed black bars in some apps (Discord), empty-looking brightness/volume sliders, the emoji keyboard's delete key and category bar, overlapping pages in settings",
+        "Black behind the passcode / Face ID screen"
+      ]
+    },
+    {
       "version": "0.6.24",
       "changes": [
         "Control Center: animated icons (rotation lock and others) are monochrome too: a light tile with a black glyph when on",
