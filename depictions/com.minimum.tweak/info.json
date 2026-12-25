@@ -28,6 +28,12 @@
   "credits": "Minimum by scenegore. Works alongside MusicStuff's Reachability player.",
   "changelog": [
     {
+      "version": "0.6.36",
+      "changes": [
+        "Intro: no page dots, just skip and next"
+      ]
+    },
+    {
       "version": "0.6.35",
       "changes": [
         "Intro: the last page lifts away like closing an app: it follows your finger, shrinks and rounds its corners, then carries on up with your swipe"
